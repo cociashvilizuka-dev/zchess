@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZChess - Play Chess Online</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">♟ <span>ZChess</span></div>
+
+        <nav>
+            <a href="#game">თამაში</a>
+            <a href="#features">შესახებ</a>
+        </nav>
+
+        <button class="new-game-top" id="newGameTop">ახალი თამაში</button>
+    </header>
+
+    <main class="container" id="game">
+
+        <section class="game-section">
+            <div class="game-heading">
+                <div>
+                    <p class="small-title">ZCHESS ONLINE</p>
+                    <h1>ითამაშე ჭადრაკი!</h1>
+                </div>
+                <div class="online-status">
+                    <span></span> მზად არის
+                </div>
+            </div>
+
+            <div class="player player-top">
+                <div class="avatar">♚</div>
+                <div>
+                    <h3>შავი მოთამაშე</h3>
+                    <p>Black</p>
+                </div>
+                <div class="turn-label" id="blackTurn"></div>
+            </div>
+
+            <div class="board-wrapper">
+                <div class="chessboard" id="board"></div>
+            </div>
+
+            <div class="player player-bottom">
+                <div class="avatar">♔</div>
+                <div>
+                    <h3>თეთრი მოთამაშე</h3>
+                    <p>White</p>
+                </div>
+                <div class="turn-label" id="whiteTurn">სვლა</div>
+            </div>
+
+            <div class="board-buttons">
+                <button id="flipBtn">⇅ დაფის შეტრიალება</button>
+                <button id="undoBtn">↶ სვლის გაუქმება</button>
+                <button id="newGameBtn">＋ ახალი თამაში</button>
+            </div>
+        </section>
+
+        <aside class="sidebar">
+            <div class="sidebar-card">
+                <h2>თამაშის ინფორმაცია</h2>
+                <div class="divider"></div>
+
+                <div class="info-row">
+                    <span>თამაშის რეჟიმი</span>
+                    <strong>2 მოთამაშე</strong>
+                </div>
+
+                <div class="info-row">
+                    <span>მიმდინარე სვლა</span>
+                    <strong id="turnText">თეთრები</strong>
+                </div>
+
+                <div class="info-row">
+                    <span>სტატუსი</span>
+                    <strong class="game-status" id="status">მიმდინარეობს</strong>
+                </div>
+
+                <div class="divider"></div>
+
+                <h3>სვლების ისტორია</h3>
+                <div class="move-history" id="history">
+                    <p class="empty-history">ჯერ სვლები არ შესრულებულა</p>
+                </div>
+            </div>
+
+            <div class="sidebar-card tip-card">
+                <div class="tip-icon">♟</div>
+                <h3>გახდი უკეთესი მოთამაშე!</h3>
+                <p>ივარჯიშე, იფიქრე რამდენიმე სვლით წინ და გახდი ჭადრაკის ოსტატი!</p>
+            </div>
+        </aside>
+
+    </main>
+
+    <section class="features" id="features">
+        <h2>რატომ ZChess?</h2>
+        <div class="feature-grid">
+            <div class="feature">
+                <span>♟</span>
+                <h3>ითამაშე მარტივად</h3>
+                <p>ისიამოვნე ჭადრაკით მარტივი და ლამაზი ინტერფეისით.</p>
+            </div>
+            <div class="feature">
+                <span>⚡</span>
+                <h3>სწრაფი თამაში</h3>
+                <p>დაიწყე ახალი პარტია ნებისმიერ დროს.</p>
+            </div>
+            <div class="feature">
+                <span>🏆</span>
+                <h3>ივარჯიშე</h3>
+                <p>გააუმჯობესე შენი საჭადრაკო უნარები.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="logo">♟ ZChess</div>
+        <p>© 2026 ZChess. All rights reserved.</p>
+    </footer>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
